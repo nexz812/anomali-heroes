@@ -1,0 +1,6 @@
+# Apakah skill boleh melukai pemain lain (false = hanya mob)
+damage-players: true
+# Pengali damage semua skill (1.0 = normal)
+damage-multiplier: 1.0
+# Pengali waktu jeda skill (0.5 = separuh, 2.0 = dua kali)
+cooldown-multiplier: 1.0

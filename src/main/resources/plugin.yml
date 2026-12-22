@@ -1,0 +1,15 @@
+name: UmbraHeroes
+version: 0.1.0
+main: id.umbra.heroes.UmbraHeroes
+api-version: '1.21'
+description: Pilih karakter hero, villain, dan anti-hero orisinal dengan skill khusus.
+commands:
+  hero:
+    description: Pilih atau lepas karakter
+    usage: /hero [list|off|<id>] [pemain]
+    aliases: [heroes]
+permissions:
+  umbra.use:
+    default: true
+  umbra.admin:
+    default: op
